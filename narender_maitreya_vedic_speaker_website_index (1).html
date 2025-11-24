@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Narender Maitreya — Vedic Speaker & Puja Services</title>
+  <meta name="description" content="Narender Maitreya - Vedic pravachan, Hindu puja services, online bhajans and booking/enquiry." />
+  <style>
+    /* Simple, modern responsive styles (single-file) */
+    :root{--accent:#7c3aed;--muted:#6b7280;--card:#ffffff;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;background:var(--bg);color:#111}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#f3e8ff,#ede9fe);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-bottom:28px}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .services{display:flex;flex-wrap:wrap;gap:10px}
+    .service{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid #eef2ff;color:#0f172a;font-weight:600}
+    .youtube-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    iframe{width:100%;height:210px;border-radius:8px;border:0}
+    form label{display:block;font-weight:600;margin:10px 0 6px}
+    input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;border:0;font-weight:700;cursor:pointer}
+    .muted{color:var(--muted);font-size:14px}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}.youtube-grid{grid-template-columns:1fr}.logo{width:48px;height:48px}}
+    /* admin bookings table */
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th,td{padding:10px;border-bottom:1px solid #eef2ff;text-align:left}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NM</div>
+        <div>
+          <div style="font-weight:700">Narender Maitreya</div>
+          <div class="muted">Vedic Pravachan • Puja Services • Spiritual Guidance</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#videos">Videos</a>
+        <a href="#booking">Book / Enquire</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Narender Maitreya</h1>
+        <p class="lead">Experienced Vedic speaker offering pravachan, satsang, and traditional Hindu puja services for home and temple — available for bookings nationwide.</p>
+        <div id="about">
+          <h3>About</h3>
+          <p class="muted">Narender Maitreya (change this text) brings years of Vedic training and experience performing pujas like Satyanarayan, Ganesh, Havan, Grah Shanti and more. He also conducts online pravachans and bhajan sessions.</p>
+        </div>
+
+        <div id="services" style="margin-top:12px">
+          <h3>Popular Services</h3>
+          <div class="services">
+            <div class="service">Satyanarayan Puja</div>
+            <div class="service">Griha Pravesh</div>
+            <div class="service">Havan / Yagya</div>
+            <div class="service">Mundan / Upanayan</div>
+            <div class="service">Online Pravachan</div>
+            <div class="service">Personal Shanti Puja</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <h3>Contact</h3>
+          <div style=\"margin-top:6px;display:flex;gap:8px;flex-wrap:wrap\">
+            <a href=\"tel:+919312080693\" style=\"background:#10b981;color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600\">📞 Call Now</a>
+            <a href=\"https://wa.me/919312080693\" target=\"_blank\" style=\"background:#25D366;color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600\">💬 WhatsApp</a>
+            <a href=\"mailto:dwivedivishwaprakash@gmail.com\" style=\"background:#3b82f6;color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600\">✉️ Email</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>Quick Enquiry</h3>
+        <p class="muted small">Fill basic details and download a calendar invite when confirmed.</p>
+        <form id="quickForm">
+          <label for="qname">Name</label>
+          <input id="qname" required placeholder="Your name" />
+          <label for="qphone">Phone</label>
+          <input id="qphone" required placeholder="Mobile number" />
+          <label for="qservice">Service</label>
+          <select id="qservice">
+            <option>Satyanarayan Puja</option>
+            <option>Havan / Yagya</option>
+            <option>Online Pravachan</option>
+            <option>Other</option>
+          </select>
+          <label for="qdate">Preferred date & time</label>
+          <input id="qdate" type="datetime-local" />
+          <div style="margin-top:12px">
+            <button class="btn" type="submit">Send Enquiry</button>
+          </div>
+        </form>
+        <div id="qmsg" class="muted small" style="margin-top:10px"></div>
+      </aside>
+    </section>
+
+    <section id="videos" class="card" style="margin-bottom:18px">
+      <h3>Recent YouTube Videos</h3>
+      <a href="https://www.youtube.com/c/acharyanarendramaitreya" target="_blank" style="display:inline-block;margin:8px 0;padding:8px 14px;border-radius:10px;background:#ff0000;color:white;font-weight:700;text-decoration:none">Subscribe on YouTube</a>
+      <p class="muted small">Embedded YouTube videos — replace the video IDs below with real ones.</p>
+      <div class="youtube-grid" id="ytGrid">
+        <!-- YouTube iframes are generated by script from the videoIDs array -->
+      </div>
+    </section>
+
+    <section class="card" id="booking">
+      <h3>Full Booking / Enquiry Form</h3>
+      <p class="muted small">This form saves the enquiry locally (no server) and lets you download an .ics calendar invite for the scheduled slot. To receive email automatically, replace the <code>sendByEmail</code> function with your email backend or Formspree endpoint.</p>
+      <form id="bookingForm">
+        <label for="name">Full name</label>
+        <input id="name" required placeholder="Full name" />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="name@example.com" />
+
+        <label for="phone">Phone number</label>
+        <input id="phone" required placeholder="+91-9312080693" />
+
+        <label for="service">Service required</label>
+        <select id="service">
+          <option>Satyanarayan Puja</option>
+          <option>Griha Pravesh</option>
+          <option>Havan / Yagya</option>
+          <option>Online Pravachan</option>
+          <option>Other</option>
+        </select>
+
+        <label for="date">Preferred date & time</label>
+        <input id="date" type="datetime-local" required />
+
+        <label for="address">Address / Location</label>
+        <textarea id="address" rows="3" placeholder="Full address (city, area, landmark)"></textarea>
+
+        <div style="margin-top:12px">
+          <button class="btn" type="submit">Submit & Create Calendar Invite</button>
+        </div>
+      </form>
+
+      <div id="bookingMsg" class="muted small" style="margin-top:10px"></div>
+
+      <div style="margin-top:18px">
+        <h4>Saved enquiries (admin)</h4>
+        <p class="muted small">Enter admin passcode to view stored enquiries.</p>
+        <input id="adminPass" placeholder="Admin passcode" style="width:auto;display:inline-block;padding:8px;border-radius:8px;border:1px solid #e6e9ee" />
+        <button class="btn" id="viewBookingsBtn" style="display:inline-block;margin-left:8px">View</button>
+        <div id="adminArea" style="margin-top:12px;display:none"></div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Narender Maitreya — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // ====== CONFIG: change these to match Narender Maitreya's details ======
+    const config = {
+      name: 'Narender Maitreya',
+      phone: '+91-9312080693',
+      email: 'dwivedivishwaprakash@gmail.com',
+      youtubeIDs: ['cNa6h1XCxIA','SqC_Lba9DNY','wafASjgbvdU'], // replace with real video ids
+      adminPasscode: 'maitreya123' // change this to something secure before use
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Populate contact placeholders
+    document.querySelector('.muted').textContent = document.querySelector('.muted').textContent;
+
+    // Render YouTube videos
+    const ytGrid = document.getElementById('ytGrid')
+    function createIframe(id){
+      const wrapper = document.createElement('div')
+      const iframe = document.createElement('iframe')
+      iframe.src = 'https://www.youtube.com/embed/' + id
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture'
+      iframe.allowFullscreen = true
+      wrapper.appendChild(iframe)
+      return wrapper
+    }
+    config.youtubeIDs.forEach(id => ytGrid.appendChild(createIframe(id)))
+
+    // Quick enquiry form: stores locally and provides mailto fallback
+    document.getElementById('quickForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('qname').value.trim();
+      const phone = document.getElementById('qphone').value.trim();
+      const service = document.getElementById('qservice').value;
+      const date = document.getElementById('qdate').value;
+      const booking = {name,phone,service,date,created:new Date().toISOString()}
+      saveBooking(booking)
+      document.getElementById('qmsg').textContent = 'Enquiry saved locally. A calendar invite will be created after full confirmation. (This demo stores data in browser only)'
+
+      // mailto fallback — open user's email client prefilled (optional)
+      const mailto = `mailto:${config.email}?subject=${encodeURIComponent('Enquiry: '+service)}&body=${encodeURIComponent('Name: '+name+'\nPhone: '+phone+'\nPreferred: '+date)}`
+      // window.location.href = mailto // uncomment if you want to open email client automatically
+      this.reset()
+    })
+
+    // Booking form handler: save, create .ics and offer download
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value;
+      const address = document.getElementById('address').value.trim();
+      if(!date){document.getElementById('bookingMsg').textContent='Please select a date and time';return}
+
+      const booking = {name,email,phone,service,date,address,created:new Date().toISOString(),id:Date.now()}
+      saveBooking(booking)
+      document.getElementById('bookingMsg').textContent = 'Enquiry saved locally. Downloading calendar invite...'
+
+      // Create .ics file and prompt download
+      const ics = createICS({title: service + ' with ' + config.name, description: `Booking for ${name} (${phone})\nService: ${service}\nAddress: ${address}`, dtstart: date, durationMinutes: 120, location: address})
+      downloadFile(ics, `${service.replace(/\s+/g,'_')}_${name.replace(/\s+/g,'_')}.ics`, 'text/calendar')
+
+      // Optionally: call a function to send email to admin (no-op in this demo)
+      // sendByEmail(booking)
+
+      this.reset()
+    })
+
+    // Simple localStorage persistence
+    function saveBooking(obj){
+      const list = JSON.parse(localStorage.getItem('nm_bookings')||'[]')
+      list.push(obj)
+      localStorage.setItem('nm_bookings', JSON.stringify(list))
+    }
+
+    // Admin view
+    document.getElementById('viewBookingsBtn').addEventListener('click', function(){
+      const pass = document.getElementById('adminPass').value
+      const area = document.getElementById('adminArea')
+      area.innerHTML = ''
+      if(pass !== config.adminPasscode){ area.innerHTML = '<div class="muted">Invalid passcode</div>'; return }
+      const rows = JSON.parse(localStorage.getItem('nm_bookings')||'[]')
+      if(rows.length===0){ area.innerHTML = '<div class="muted">No enquiries saved.</div>'; return }
+      let html = '<table><thead><tr><th>Name</th><th>Service</th><th>When</th><th>Contact</th><th>Notes</th></tr></thead><tbody>'
+      rows.reverse().forEach(r=>{
+        html += `<tr><td>${escapeHtml(r.name||'')}</td><td>${escapeHtml(r.service||'')}</td><td class="small">${escapeHtml(r.date||r.created||'')}</td><td class="small">${escapeHtml(r.phone||'')}<br>${escapeHtml(r.email||'')}</td><td class="small">${escapeHtml(r.address||'')}</td></tr>`
+      })
+      html += '</tbody></table>'
+      area.innerHTML = html
+    })
+
+    // Utilities: create ICS
+    function toIcsDate(dtStr){
+      // dtStr is yyyy-mm-ddThh:MM (local). Convert to UTC in ICS format YYYYMMDDTHHMMSSZ
+      const d = new Date(dtStr)
+      const y = d.getUTCFullYear(); const m = String(d.getUTCMonth()+1).padStart(2,'0'); const day = String(d.getUTCDate()).padStart(2,'0');
+      const hh = String(d.getUTCHours()).padStart(2,'0'); const mm = String(d.getUTCMinutes()).padStart(2,'0'); const ss = '00';
+      return `${y}${m}${day}T${hh}${mm}${ss}Z`
+    }
+    function createICS({title,description,dtstart,durationMinutes=60,location=''}){
+      const dtstamp = toIcsDate(new Date().toISOString())
+      const dtstartIcs = toIcsDate(dtstart)
+      const dtend = new Date(dtstart); dtend.setMinutes(dtend.getMinutes()+durationMinutes)
+      const dtendIcs = toIcsDate(dtend.toISOString())
+      const uid = 'nm-'+Date.now()+'@example.com'
+      return `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//NarenderMaitreya//Booking//EN\nBEGIN:VEVENT\nUID:${uid}\nDTSTAMP:${dtstamp}\nDTSTART:${dtstartIcs}\nDTEND:${dtendIcs}\nSUMMARY:${escapeIcs(title)}\nDESCRIPTION:${escapeIcs(description)}\nLOCATION:${escapeIcs(location)}\nEND:VEVENT\nEND:VCALENDAR`;
+    }
+    function escapeIcs(s){ return (s||'').replace(/\n/g,'\\n').replace(/,/g,'\,') }
+
+    function downloadFile(content, filename, mime){
+      const blob = new Blob([content], {type: mime||'text/plain'})
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement('a')
+      a.href = url; a.download = filename
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url)
+    }
+
+    function downloadICS(icsContent, filename){ downloadFile(icsContent, filename, 'text/calendar') }
+
+    // basic HTML escape
+    function escapeHtml(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') }
+
+    // Placeholder: send email via server or 3rd party
+    function sendByEmail(booking){
+      // This is intentionally a placeholder — to enable sending emails automatically you need a server
+      // Example options:
+      // 1) Use Formspree or Getform by setting a form action to their endpoint
+      // 2) Implement a small server (Node/Express) using nodemailer to send admin email and confirmation to user
+      // 3) Connect to Zapier/Integromat to route submissions to email, Google Sheets, WhatsApp, etc.
+      console.log('sendByEmail placeholder', booking)
+    }
+
+  </script>
+</body>
+</html>
